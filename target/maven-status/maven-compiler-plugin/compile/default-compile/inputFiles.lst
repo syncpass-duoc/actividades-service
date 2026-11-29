@@ -1,0 +1,8 @@
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/ActividadesApplication.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/controller/EventoController.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/dto/EventoRequest.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/dto/EventoResponse.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/mapper/EventoMapper.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/model/Evento.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/repository/EventoRepository.java
+/home/cyclops/workspace/app-movil/actividades-service/src/main/java/cl/syncpass/actividades/service/EventoService.java
